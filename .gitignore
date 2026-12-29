@@ -1,0 +1,12 @@
+.venv/
+checkpoints_v2/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.flac
+*.ogg
+__pycache__/
+*.pyc
+qa-*.png
+node_modules/

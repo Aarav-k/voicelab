@@ -1,0 +1,7 @@
+# Official OpenVoice V2 / MeloTTS pinned upstream commits, Python 3.9 recommended.
+# Install the CPU or GPU PyTorch build appropriate to your machine before these.
+git+https://github.com/myshell-ai/OpenVoice.git@74a1d147b17a8c3092dd5430504bd83ef6c7eb23
+git+https://github.com/myshell-ai/MeloTTS.git@209145371cff8fc3bd60d7be902ea69cbdb7965a
+fastapi==0.115.12
+uvicorn==0.29.0
+python-multipart==0.0.20
